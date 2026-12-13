@@ -2,7 +2,7 @@
 
 An offline 3D map of the ski touring around Kokanee Glacier Cabin (Kokanee Glacier Provincial Park, BC), for PC and phone.
 
-**Status:** full build complete (9 zones, 41 routes, full ATES area); awaiting first deploy. Build history: [docs/build/ORCHESTRATOR.md](docs/build/ORCHESTRATOR.md) and [docs/build/STATUS.md](docs/build/STATUS.md).
+**Status:** deployed at https://scarrj.github.io/kokanee/ (9 zones, 41 routes, full ATES area, offline-capable). **Setting up on another computer: [docs/HANDOVER.md](docs/HANDOVER.md).** Build history: [docs/build/ORCHESTRATOR.md](docs/build/ORCHESTRATOR.md) and [docs/build/STATUS.md](docs/build/STATUS.md).
 
 ## Layout
 | Path | Contents |
